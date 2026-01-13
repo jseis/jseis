@@ -1,4 +1,12 @@
-## Hi there 👋
+## About Me
+
+I'm Jonah Eisen, a computer engineer and applied mathematician currently working at [Rogers](https://www.rogers.com/), with past experience at [Defence Research and Development Canada (DRDC)](https://www.canada.ca/en/defence-research-development.html) and the [Royal Bank of Canada](https://www.rbcroyalbank.com/personal.html). Through work, schooling, and hobbies, I have experience coding for mathematical modeling, production, and automation of laborious tasks. My interest in research began during my BASc in Applied Mathematics and Engineering at [Queen's University](https://www.queensu.ca/) and developed further while studying Information Theory during my MASc at the [University of Waterloo](https://uwaterloo.ca/). Links to my research can be found on my [ORCID](https://orcid.org/0000-0002-9454-3051) profile.
+
+To build on concepts familiar from past work, I'm completing the University of Toronto's [Data Science and Machine Learning Certificate](https://certificates.datasciences.utoronto.ca/). Several repositories here are associated with that course's work. I've also found an interest in finance and developed some core competencies through the [Canadian Securities Course](https://www.credly.com/users/jonah-eisen).
+
+In my free time, I like to play bridge and board games. I'm a big baseball and football fan and enjoy playing sports.
+
+If you'd like to discuss anything above, from work to hobbies, I'm always happy to connect on [LinkedIn](www.linkedin.com/in/jonah-eisen-161893108)!
 
 <!--
 **jseis/jseis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
